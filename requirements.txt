@@ -1,0 +1,6 @@
+streamlit
+pdfplumber
+nltk
+pandas
+matplotlib
+scikit-learn
